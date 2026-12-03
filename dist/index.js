@@ -35978,7 +35978,6 @@ async function run(_local, _lib, _branch) {
     const collections = [
       {name: 'fortress', label: '🏯 fortress'},
       {name: 'harmonic', label: '🎵 harmonic'},
-      {name: 'ionic', label: '🏛️ ionic'},
       {name: 'jetty', label: '🪵 jetty'},
       {name: 'rotary', label: '🎡 rotary'}
     ];
